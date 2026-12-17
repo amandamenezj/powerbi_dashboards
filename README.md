@@ -50,7 +50,7 @@ Análise do desempenho comercial.
 - **Indicadores:** _(ex.: faturamento total, ticket médio, quantidade vendida, vendas por produto/região/vendedor)_
 - **Principais insights:** _(descreva aqui o que o dashboard permite descobrir)_
 
-> 📸 _Adicione um print em `01-dashboard-vendas/imagens/`_
+> ![Dashboard de Vendas](./03-dashboard-rh-ia/imagens/dashboard-vendas.png)
 
 ### 2️⃣ Dashboard de Produção
 
