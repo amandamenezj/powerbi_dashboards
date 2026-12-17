@@ -1,0 +1,24 @@
+# Power BI
+*.pbi*.tmp
+*.pbix.bak
+.pbi/
+**/.pbi/
+*.pbids.bak
+
+# Arquivos temporários e de cache do Power BI
+**/localSettings.json
+**/cache.abf
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+
+# Arquivos temporários
+*.tmp
+*.log
+~$*
