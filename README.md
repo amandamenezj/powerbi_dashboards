@@ -39,7 +39,7 @@ Este repositório documenta minha evolução prática em **Business Intelligence
 |---|-----------|------|--------|
 | 1 | [Dashboard de Vendas](./01-dashboard-vendas) | Comercial | ✅ Concluído |
 | 2 | [Dashboard de Produção](./02-dashboard-producao) | Operações / Indústria | ✅ Concluído |
-| 3 | [Dashboard de RH com IA](./03-dashboard-rh-ia) | Recursos Humanos | ✅ Concluído |
+| 3 | [Dashboard de RH com IA](./03-dashboard-rh-ia) | Recursos Humanos | 🔜 Em breve |
 | 4 | Dashboard 4 | A definir | 🔜 Em breve |
 
 ### 1️⃣ Dashboard de Vendas
