@@ -60,7 +60,7 @@ Monitoramento da produção e da eficiência operacional.
 - **Indicadores:** _(ex.: volume produzido, meta x realizado, eficiência, perdas/refugo)_
 - **Principais insights:** _(descreva aqui)_
 
-> 📸 _Adicione um print em `02-dashboard-producao/imagens/`_
+![Dashboard de Produçãos](./02-dashboard-producao/imagens/producao.png)
 
 ### 3️⃣ Dashboard de RH com IA
 
